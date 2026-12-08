@@ -1472,7 +1472,7 @@
    "title": "al Raḍī, sharḥ al Kāfiyah",
    "author": "",
    "type": "poetry",
-   "bytes": 1186002,
+   "bytes": 1122408,
    "path": "poetry/al Raḍī, sharḥ al Kāfiyah.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1769,7 +1769,7 @@
    "title": "كتاب المشتبه للذهبي",
    "author": "",
    "type": "poetry",
-   "bytes": 955531,
+   "bytes": 913303,
    "path": "poetry/كتاب المشتبه للذهبي.txt",
    "source_catalog": "https://archive.org/details/01006_201802",
    "title_source": "catalog"
@@ -1949,7 +1949,7 @@
    "title": "المغني في الانباء عن غريب المهذب والاسماء",
    "author": "",
    "type": "poetry",
-   "bytes": 825187,
+   "bytes": 732216,
    "path": "poetry/المغني في الانباء عن غريب المهذب والاسماء.txt",
    "source_catalog": "https://archive.org/details/01-4732_202302",
    "title_source": "catalog"
@@ -2309,7 +2309,7 @@
    "title": "Mohemat AL Elem",
    "author": "",
    "type": "poetry",
-   "bytes": 609315,
+   "bytes": 501415,
    "path": "poetry/Mohemat AL Elem.txt",
    "source_catalog": "https://archive.org/details/02-mohemat-al-elem",
    "title_source": "catalog"
@@ -8096,7 +8096,7 @@
    "title": "Al-Giblah 1923 - 1924: Iss 709",
    "author": "",
    "type": "poetry",
-   "bytes": 34807,
+   "bytes": 29573,
    "path": "poetry/Al-Giblah 1923 - 1924 Iss 709.txt",
    "source_catalog": "https://archive.org/details/sim_al-giblah_1923-1924_709",
    "title_source": "catalog"
@@ -8321,7 +8321,7 @@
    "title": "Al-Giblah 1923 - 1924: Iss 740",
    "author": "",
    "type": "poetry",
-   "bytes": 31552,
+   "bytes": 26637,
    "path": "poetry/Al-Giblah 1923 - 1924 Iss 740.txt",
    "source_catalog": "https://archive.org/details/sim_al-giblah_1923-1924_740",
    "title_source": "catalog"
@@ -11237,7 +11237,7 @@
    "title": "كتاب الأموال للإمام أبو عبيد القاسم بن سلام",
    "author": "كتب",
    "type": "prose",
-   "bytes": 1630873,
+   "bytes": 1611735,
    "path": "prose/كتاب الأموال للإمام أبو عبيد القاسم بن سلام.txt",
    "source_catalog": "https://archive.org/details/01-77409_202301",
    "title_source": "catalog"
@@ -11255,7 +11255,7 @@
    "title": "سنن الحافظ ابى عبد الله محمد بن يزيد القزوينى ابن ماجة",
    "author": "",
    "type": "prose",
-   "bytes": 1619680,
+   "bytes": 1577596,
    "path": "prose/سنن الحافظ ابى عبد الله محمد بن يزيد القزوينى ابن ماجة (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -11849,7 +11849,7 @@
    "title": "Annales quos scripsit Abu Djafar Mohammed Ibn Djarir at-Tabari, 1st Series, V",
    "author": "Tabari, Abu Djafar Mohammad Ibn Djarir؛ Goeje, M. J. de (Ed.)؛ Prym, E.",
    "type": "prose",
-   "bytes": 1269402,
+   "bytes": 972739,
    "path": "prose/Annales quos scripsit Abu Djafar Mohammed Ibn Djarir at-Tabari, 1st Series, V.txt",
    "source_catalog": "https://archive.org/details/india.history.resource.86986",
    "title_source": "catalog"
@@ -12425,7 +12425,7 @@
    "title": "كتاب الجرح والتعديل بين المتشددين والمتساهلين محمد طاهر الجوابي",
    "author": "",
    "type": "prose",
-   "bytes": 1156234,
+   "bytes": 1122851,
    "path": "prose/كتاب الجرح والتعديل بين المتشددين والمتساهلين محمد طاهر الجوابي.txt",
    "source_catalog": "https://archive.org/details/010168",
    "title_source": "catalog"
@@ -12578,7 +12578,7 @@
    "title": "المسرحية فى الادب العربى الحديث 1847 1914",
    "author": "",
    "type": "prose",
-   "bytes": 1128259,
+   "bytes": 1088018,
    "path": "prose/المسرحية فى الادب العربى الحديث 1847 1914.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -12821,7 +12821,7 @@
    "title": "مجموع آثار سماحة الشيخ. عبدالله بن محمد بن حميد",
    "author": "",
    "type": "prose",
-   "bytes": 1063025,
+   "bytes": 1044844,
    "path": "prose/مجموع آثار سماحة الشيخ. عبدالله بن محمد بن حميد.txt",
    "source_catalog": "https://archive.org/details/17_20260303_202603",
    "title_source": "catalog"
@@ -14396,7 +14396,7 @@
    "title": "المكتبة العربية",
    "author": "مكتبة الهلال",
    "type": "prose",
-   "bytes": 806638,
+   "bytes": 769905,
    "path": "prose/المكتبة العربية.txt",
    "source_catalog": "https://archive.org/details/01_20250502_20250502",
    "title_source": "catalog"
@@ -15287,7 +15287,7 @@
    "title": "محمد بن إسحاق، حديثه وعلله، دراسة تطبيقية في الكتب الستة",
    "author": "",
    "type": "prose",
-   "bytes": 695142,
+   "bytes": 639305,
    "path": "prose/محمد بن إسحاق، حديثه وعلله، دراسة تطبيقية في الكتب الستة.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -15458,7 +15458,7 @@
    "title": "Fwaed Mjmuo",
    "author": "",
    "type": "prose",
-   "bytes": 673409,
+   "bytes": 647037,
    "path": "prose/Fwaed Mjmuo.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -15629,7 +15629,7 @@
    "title": "نقائض جرير والأخطل",
    "author": "",
    "type": "prose",
-   "bytes": 655282,
+   "bytes": 629433,
    "path": "prose/نقائض جرير والأخطل (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -15890,7 +15890,7 @@
    "title": "اداء ما وجب من بيان وضع الوضاعين في رجب",
    "author": "",
    "type": "prose",
-   "bytes": 626985,
+   "bytes": 605255,
    "path": "prose/اداء ما وجب من بيان وضع الوضاعين في رجب.txt",
    "source_catalog": "https://archive.org/details/155783745",
    "title_source": "catalog"
@@ -16178,7 +16178,7 @@
    "title": "إقتصاديات نظم المعلومات المحاسبية و الإدارية 1465",
    "author": "",
    "type": "prose",
-   "bytes": 592091,
+   "bytes": 543687,
    "path": "prose/إقتصاديات نظم المعلومات المحاسبية و الإدارية 1465.txt",
    "source_catalog": "https://archive.org/details/0754pdf1465",
    "title_source": "catalog"
@@ -16448,7 +16448,7 @@
    "title": "تبصير المنتبه بتحرير المشتبه",
    "author": "",
    "type": "prose",
-   "bytes": 556196,
+   "bytes": 522264,
    "path": "prose/تبصير المنتبه بتحرير المشتبه (3).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17141,7 +17141,7 @@
    "title": "كتاب الضعفاء والمتروكون للنسائي",
    "author": "",
    "type": "prose",
-   "bytes": 488392,
+   "bytes": 473862,
    "path": "prose/كتاب الضعفاء والمتروكون للنسائي.txt",
    "source_catalog": "https://archive.org/details/010361",
    "title_source": "catalog"
@@ -17366,7 +17366,7 @@
    "title": "كتاب الضعفاء والمتروكين للنسائي",
    "author": "",
    "type": "prose",
-   "bytes": 463259,
+   "bytes": 451646,
    "path": "prose/كتاب الضعفاء والمتروكين للنسائي.txt",
    "source_catalog": "https://archive.org/details/010362",
    "title_source": "catalog"
@@ -17600,7 +17600,7 @@
    "title": "كيف تعمل المؤثرات السينمائية لافلام الهواه",
    "author": "\"النحاس، هاشم.\"",
    "type": "prose",
-   "bytes": 439246,
+   "bytes": 429355,
    "path": "prose/كيف تعمل المؤثرات السينمائية لافلام الهواه.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-185974",
    "title_source": "catalog"
